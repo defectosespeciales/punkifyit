@@ -117,7 +117,9 @@ function loadImage(url) {
 }
 
 async function prepareLetter(key) {
-  const img = await loadImage(LETTERS_URL + key + '.png');
+  const url = LETTERS_URL + key + '.png';
+  // Si falla, puede ser por una respuesta antigua guardada en la caché: se pide una vez más sin ella
+  const img = await loadImage(url).catch(() => loadImage(url + '?t=' + Date.now()));
   const [width, height, x, y] = CROPS[key];
   const canvas = createCanvas(width, height);
   const ctx = canvas.getContext('2d');
