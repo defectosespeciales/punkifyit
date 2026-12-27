@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="generator" content="DFX">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Transform any word into a rebellious punk-style design with Punkify-it. Let your text scream with attitude and download your unique creation in seconds!">  
+  <title>Punkify-it</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        html {
+            background-color: #fef400;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        input[type="text"] {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+        #result {
+            margin-top: 20px;
+            overflow-x: auto;
+        }
+        img {
+            max-width: 100%;
+        }
+        .row-span {
+            max-width: 500px;
+            text-align: center;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="row-span">
+    <img src="punkifyit.png" alt="Punkify-it">
+    </div>
+    <input type="text" id="text" maxlength="40" placeholder="Escribe hasta 40 caracteres">
+    <button id="generate">Generar</button>
+    <div id="result"></div>
+
+    <script src="punkify.js"></script>
+</body>
+</html>
