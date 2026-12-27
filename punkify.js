@@ -1,3 +1,7 @@
+/*
+ * Punkify-it
+ * © DFX 2026
+ */
 'use strict';
 
 // Carpeta con las letras originales (1280 x 1920). No se incluyen en el repositorio.

@@ -17,3 +17,7 @@ Si la app está en un dominio distinto al de las letras, el servidor de las letr
 ```apache
 Header set Access-Control-Allow-Origin "*"
 ```
+
+## Licencia
+
+© DFX 2026. Todos los derechos reservados. Consulta [LICENSE](LICENSE). Las letras pertenecen a Indieground y conservan su propia licencia.
